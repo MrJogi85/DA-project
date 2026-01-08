@@ -1,0 +1,601 @@
+Date,Employee_ID,Employee_Name,Department,Job_Role,Shift,Location,Status,Hours_Worked,OverUnder,Productivity_Score
+2025-01-01,E001,Michael Johnson,HR,HR Executive,Morning,Office A,Absent,0,Normal,0
+2025-01-01,E002,Jennifer Williams,Finance,Accountant,Evening,Office A,Present,7,Normal,85
+2025-01-01,E003,Christopher Davis,IT,Software Engineer,Evening,Office A,Present,9,Overtime,68
+2025-01-01,E004,Jessica Miller,Sales,Sales Associate,Morning,Office A,Present,9,Overtime,96
+2025-01-01,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Present,9,Overtime,84
+2025-01-01,E006,Emily Taylor,IT,Data Analyst,Evening,Remote,Present,7,Normal,74
+2025-01-01,E007,Matthew Moore,HR,Recruiter,Night,Office B,Present,8,Normal,85
+2025-01-01,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office A,Present,9,Overtime,90
+2025-01-01,E009,Joshua Thomas,Sales,Sales Executive,Night,Office B,Present,8,Normal,96
+2025-01-01,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Remote,Present,9,Overtime,71
+2025-01-01,E011,Andrew White,IT,System Administrator,Night,Office A,Present,9,Overtime,76
+2025-01-01,E012,Elizabeth Harris,HR,HR Coordinator,Night,Office A,Absent,0,Normal,0
+2025-01-01,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Present,9,Overtime,92
+2025-01-01,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Absent,0,Normal,0
+2025-01-01,E015,Brandon Garcia,Operations,Maintenance Lead,Morning,Office B,Present,9,Overtime,94
+2025-01-01,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,8,Normal,66
+2025-01-01,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office A,Absent,0,Normal,0
+2025-01-01,E018,Lauren Clark,HR,Talent Specialist,Morning,Office A,Present,9,Overtime,75
+2025-01-01,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office B,Present,8,Normal,93
+2025-01-01,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Remote,Present,8,Normal,97
+2025-01-02,E001,Michael Johnson,HR,HR Executive,Morning,Remote,Present,8,Normal,76
+2025-01-02,E002,Jennifer Williams,Finance,Accountant,Night,Office A,Present,8,Normal,85
+2025-01-02,E003,Christopher Davis,IT,Software Engineer,Evening,Office A,Present,7,Normal,77
+2025-01-02,E004,Jessica Miller,Sales,Sales Associate,Morning,Remote,Absent,0,Normal,0
+2025-01-02,E005,Daniel Wilson,Operations,Operations Manager,Morning,Office B,Present,8,Normal,76
+2025-01-02,E006,Emily Taylor,IT,Data Analyst,Night,Remote,Present,7,Normal,98
+2025-01-02,E007,Matthew Moore,HR,Recruiter,Night,Remote,Present,9,Overtime,91
+2025-01-02,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office B,Present,9,Overtime,89
+2025-01-02,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office B,Leave,0,Normal,0
+2025-01-02,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Office A,Absent,0,Normal,0
+2025-01-02,E011,Andrew White,IT,System Administrator,Morning,Office B,Absent,0,Normal,0
+2025-01-02,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office B,Present,9,Overtime,67
+2025-01-02,E013,Ryan Martin,Finance,Auditor,Evening,Office B,Present,8,Normal,90
+2025-01-02,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office B,Present,8,Normal,73
+2025-01-02,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,9,Overtime,88
+2025-01-02,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Remote,Present,8,Normal,72
+2025-01-02,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office B,Present,7,Normal,70
+2025-01-02,E018,Lauren Clark,HR,Talent Specialist,Night,Office B,Late,6,Undertime,98
+2025-01-02,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office A,Present,8,Normal,89
+2025-01-02,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Present,9,Overtime,92
+2025-01-03,E001,Michael Johnson,HR,HR Executive,Night,Office A,Present,7,Normal,78
+2025-01-03,E002,Jennifer Williams,Finance,Accountant,Evening,Remote,Absent,0,Normal,0
+2025-01-03,E003,Christopher Davis,IT,Software Engineer,Morning,Remote,Present,8,Normal,67
+2025-01-03,E004,Jessica Miller,Sales,Sales Associate,Morning,Office A,Present,9,Overtime,60
+2025-01-03,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Present,8,Normal,64
+2025-01-03,E006,Emily Taylor,IT,Data Analyst,Night,Remote,Present,7,Normal,96
+2025-01-03,E007,Matthew Moore,HR,Recruiter,Night,Office B,Present,7,Normal,76
+2025-01-03,E008,Ashley Anderson,Finance,Financial Analyst,Night,Remote,Present,8,Normal,71
+2025-01-03,E009,Joshua Thomas,Sales,Sales Executive,Morning,Office A,Present,8,Normal,73
+2025-01-03,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office B,Absent,0,Normal,0
+2025-01-03,E011,Andrew White,IT,System Administrator,Morning,Office B,Absent,0,Normal,0
+2025-01-03,E012,Elizabeth Harris,HR,HR Coordinator,Night,Remote,Present,9,Overtime,76
+2025-01-03,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Present,8,Normal,69
+2025-01-03,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office B,Present,9,Overtime,78
+2025-01-03,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Remote,Present,7,Normal,60
+2025-01-03,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office B,Present,9,Overtime,77
+2025-01-03,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office A,Present,7,Normal,91
+2025-01-03,E018,Lauren Clark,HR,Talent Specialist,Morning,Office B,Absent,0,Normal,0
+2025-01-03,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office B,Absent,0,Normal,0
+2025-01-03,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Absent,0,Normal,0
+2025-01-04,E001,Michael Johnson,HR,HR Executive,Evening,Remote,Late,6,Undertime,82
+2025-01-04,E002,Jennifer Williams,Finance,Accountant,Evening,Remote,Present,8,Normal,60
+2025-01-04,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,9,Overtime,76
+2025-01-04,E004,Jessica Miller,Sales,Sales Associate,Morning,Office B,Present,9,Overtime,75
+2025-01-04,E005,Daniel Wilson,Operations,Operations Manager,Evening,Remote,Present,7,Normal,65
+2025-01-04,E006,Emily Taylor,IT,Data Analyst,Evening,Office A,Absent,0,Normal,0
+2025-01-04,E007,Matthew Moore,HR,Recruiter,Evening,Office A,Present,9,Overtime,87
+2025-01-04,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office A,Absent,0,Normal,0
+2025-01-04,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office A,Present,7,Normal,83
+2025-01-04,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Remote,Present,7,Normal,71
+2025-01-04,E011,Andrew White,IT,System Administrator,Morning,Office B,Present,8,Normal,75
+2025-01-04,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office A,Present,9,Overtime,90
+2025-01-04,E013,Ryan Martin,Finance,Auditor,Night,Office B,Leave,0,Normal,0
+2025-01-04,E014,Megan Thompson,Sales,Sales Coordinator,Night,Office B,Present,7,Normal,78
+2025-01-04,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,7,Normal,77
+2025-01-04,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Remote,Present,9,Overtime,75
+2025-01-04,E017,Jacob Robinson,Finance,Budget Analyst,Night,Remote,Present,8,Normal,86
+2025-01-04,E018,Lauren Clark,HR,Talent Specialist,Morning,Office B,Present,7,Normal,89
+2025-01-04,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Absent,0,Normal,0
+2025-01-04,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office A,Present,9,Overtime,86
+2025-01-05,E001,Michael Johnson,HR,HR Executive,Morning,Remote,Absent,0,Normal,0
+2025-01-05,E002,Jennifer Williams,Finance,Accountant,Night,Remote,Present,7,Normal,97
+2025-01-05,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,9,Overtime,94
+2025-01-05,E004,Jessica Miller,Sales,Sales Associate,Evening,Remote,Present,7,Normal,90
+2025-01-05,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Present,8,Normal,88
+2025-01-05,E006,Emily Taylor,IT,Data Analyst,Evening,Remote,Present,8,Normal,78
+2025-01-05,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Present,9,Overtime,70
+2025-01-05,E008,Ashley Anderson,Finance,Financial Analyst,Night,Office B,Present,7,Normal,63
+2025-01-05,E009,Joshua Thomas,Sales,Sales Executive,Night,Office B,Present,7,Normal,99
+2025-01-05,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office A,Late,4,Undertime,81
+2025-01-05,E011,Andrew White,IT,System Administrator,Night,Office B,Present,7,Normal,83
+2025-01-05,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office A,Present,7,Normal,78
+2025-01-05,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Present,9,Overtime,84
+2025-01-05,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Absent,0,Normal,0
+2025-01-05,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Remote,Present,7,Normal,88
+2025-01-05,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office B,Present,9,Overtime,84
+2025-01-05,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office B,Present,8,Normal,66
+2025-01-05,E018,Lauren Clark,HR,Talent Specialist,Evening,Remote,Present,9,Overtime,97
+2025-01-05,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office A,Absent,0,Normal,0
+2025-01-05,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Present,7,Normal,76
+2025-01-06,E001,Michael Johnson,HR,HR Executive,Night,Remote,Absent,0,Normal,0
+2025-01-06,E002,Jennifer Williams,Finance,Accountant,Night,Office A,Absent,0,Normal,0
+2025-01-06,E003,Christopher Davis,IT,Software Engineer,Morning,Remote,Late,6,Undertime,69
+2025-01-06,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Late,5,Undertime,72
+2025-01-06,E005,Daniel Wilson,Operations,Operations Manager,Night,Office B,Late,4,Undertime,86
+2025-01-06,E006,Emily Taylor,IT,Data Analyst,Evening,Office A,Absent,0,Normal,0
+2025-01-06,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Present,9,Overtime,63
+2025-01-06,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Remote,Present,9,Overtime,68
+2025-01-06,E009,Joshua Thomas,Sales,Sales Executive,Morning,Office B,Present,7,Normal,64
+2025-01-06,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Remote,Present,7,Normal,84
+2025-01-06,E011,Andrew White,IT,System Administrator,Night,Office B,Present,9,Overtime,78
+2025-01-06,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office B,Present,7,Normal,94
+2025-01-06,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,7,Normal,78
+2025-01-06,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Remote,Present,8,Normal,67
+2025-01-06,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office A,Late,5,Undertime,96
+2025-01-06,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office A,Present,7,Normal,66
+2025-01-06,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office B,Present,7,Normal,72
+2025-01-06,E018,Lauren Clark,HR,Talent Specialist,Night,Office A,Present,7,Normal,68
+2025-01-06,E019,Victoria Rodriguez,IT,QA Engineer,Night,Remote,Present,9,Overtime,79
+2025-01-06,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office B,Present,9,Overtime,69
+2025-01-07,E001,Michael Johnson,HR,HR Executive,Night,Remote,Present,8,Normal,91
+2025-01-07,E002,Jennifer Williams,Finance,Accountant,Morning,Office A,Present,7,Normal,76
+2025-01-07,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,7,Normal,97
+2025-01-07,E004,Jessica Miller,Sales,Sales Associate,Night,Office A,Present,9,Overtime,73
+2025-01-07,E005,Daniel Wilson,Operations,Operations Manager,Morning,Remote,Present,8,Normal,60
+2025-01-07,E006,Emily Taylor,IT,Data Analyst,Night,Remote,Present,9,Overtime,62
+2025-01-07,E007,Matthew Moore,HR,Recruiter,Evening,Office B,Present,8,Normal,61
+2025-01-07,E008,Ashley Anderson,Finance,Financial Analyst,Night,Office A,Present,8,Normal,86
+2025-01-07,E009,Joshua Thomas,Sales,Sales Executive,Night,Remote,Present,9,Overtime,69
+2025-01-07,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office A,Present,8,Normal,82
+2025-01-07,E011,Andrew White,IT,System Administrator,Morning,Remote,Absent,0,Normal,0
+2025-01-07,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office B,Present,9,Overtime,83
+2025-01-07,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Absent,0,Normal,0
+2025-01-07,E014,Megan Thompson,Sales,Sales Coordinator,Night,Remote,Present,9,Overtime,95
+2025-01-07,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Late,4,Undertime,83
+2025-01-07,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,8,Normal,95
+2025-01-07,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office B,Present,7,Normal,67
+2025-01-07,E018,Lauren Clark,HR,Talent Specialist,Morning,Office A,Absent,0,Normal,0
+2025-01-07,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office A,Present,7,Normal,80
+2025-01-07,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office B,Present,7,Normal,92
+2025-01-08,E001,Michael Johnson,HR,HR Executive,Night,Office B,Present,8,Normal,99
+2025-01-08,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Present,7,Normal,94
+2025-01-08,E003,Christopher Davis,IT,Software Engineer,Morning,Remote,Present,8,Normal,84
+2025-01-08,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Late,6,Undertime,97
+2025-01-08,E005,Daniel Wilson,Operations,Operations Manager,Evening,Office B,Present,7,Normal,79
+2025-01-08,E006,Emily Taylor,IT,Data Analyst,Evening,Remote,Absent,0,Normal,0
+2025-01-08,E007,Matthew Moore,HR,Recruiter,Night,Remote,Absent,0,Normal,0
+2025-01-08,E008,Ashley Anderson,Finance,Financial Analyst,Night,Remote,Present,7,Normal,72
+2025-01-08,E009,Joshua Thomas,Sales,Sales Executive,Morning,Remote,Absent,0,Normal,0
+2025-01-08,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Remote,Late,6,Undertime,78
+2025-01-08,E011,Andrew White,IT,System Administrator,Morning,Office B,Leave,0,Normal,0
+2025-01-08,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office A,Present,8,Normal,63
+2025-01-08,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,8,Normal,99
+2025-01-08,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,8,Normal,93
+2025-01-08,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,9,Overtime,68
+2025-01-08,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office A,Present,8,Normal,80
+2025-01-08,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office A,Absent,0,Normal,0
+2025-01-08,E018,Lauren Clark,HR,Talent Specialist,Morning,Office B,Present,9,Overtime,72
+2025-01-08,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Present,8,Normal,88
+2025-01-08,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office B,Present,8,Normal,67
+2025-01-09,E001,Michael Johnson,HR,HR Executive,Evening,Office B,Present,7,Normal,97
+2025-01-09,E002,Jennifer Williams,Finance,Accountant,Evening,Office B,Present,7,Normal,66
+2025-01-09,E003,Christopher Davis,IT,Software Engineer,Evening,Office B,Present,9,Overtime,62
+2025-01-09,E004,Jessica Miller,Sales,Sales Associate,Night,Office A,Absent,0,Normal,0
+2025-01-09,E005,Daniel Wilson,Operations,Operations Manager,Night,Office B,Present,9,Overtime,96
+2025-01-09,E006,Emily Taylor,IT,Data Analyst,Morning,Office A,Late,4,Undertime,77
+2025-01-09,E007,Matthew Moore,HR,Recruiter,Night,Office A,Leave,0,Normal,0
+2025-01-09,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office A,Present,9,Overtime,95
+2025-01-09,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office A,Present,9,Overtime,97
+2025-01-09,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office A,Present,9,Overtime,70
+2025-01-09,E011,Andrew White,IT,System Administrator,Morning,Remote,Late,5,Undertime,76
+2025-01-09,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office A,Present,9,Overtime,99
+2025-01-09,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,8,Normal,73
+2025-01-09,E014,Megan Thompson,Sales,Sales Coordinator,Night,Office A,Late,6,Undertime,63
+2025-01-09,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office B,Present,9,Overtime,64
+2025-01-09,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,9,Overtime,91
+2025-01-09,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Remote,Late,5,Undertime,63
+2025-01-09,E018,Lauren Clark,HR,Talent Specialist,Evening,Office A,Present,9,Overtime,97
+2025-01-09,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office B,Present,9,Overtime,79
+2025-01-09,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office A,Present,8,Normal,95
+2025-01-10,E001,Michael Johnson,HR,HR Executive,Evening,Remote,Leave,0,Normal,0
+2025-01-10,E002,Jennifer Williams,Finance,Accountant,Night,Office A,Present,7,Normal,68
+2025-01-10,E003,Christopher Davis,IT,Software Engineer,Night,Office B,Present,7,Normal,69
+2025-01-10,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Absent,0,Normal,0
+2025-01-10,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Absent,0,Normal,0
+2025-01-10,E006,Emily Taylor,IT,Data Analyst,Night,Office A,Present,7,Normal,79
+2025-01-10,E007,Matthew Moore,HR,Recruiter,Evening,Remote,Absent,0,Normal,0
+2025-01-10,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Office A,Present,8,Normal,72
+2025-01-10,E009,Joshua Thomas,Sales,Sales Executive,Morning,Office A,Present,8,Normal,85
+2025-01-10,E010,Amanda Jackson,Operations,Logistics Officer,Night,Remote,Present,9,Overtime,65
+2025-01-10,E011,Andrew White,IT,System Administrator,Night,Office A,Present,9,Overtime,79
+2025-01-10,E012,Elizabeth Harris,HR,HR Coordinator,Night,Remote,Absent,0,Normal,0
+2025-01-10,E013,Ryan Martin,Finance,Auditor,Night,Office A,Present,8,Normal,89
+2025-01-10,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office A,Present,7,Normal,90
+2025-01-10,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office A,Absent,0,Normal,0
+2025-01-10,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Remote,Present,7,Normal,99
+2025-01-10,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office B,Present,7,Normal,83
+2025-01-10,E018,Lauren Clark,HR,Talent Specialist,Morning,Office A,Absent,0,Normal,0
+2025-01-10,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Remote,Present,9,Overtime,84
+2025-01-10,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office B,Present,9,Overtime,64
+2025-01-11,E001,Michael Johnson,HR,HR Executive,Morning,Remote,Absent,0,Normal,0
+2025-01-11,E002,Jennifer Williams,Finance,Accountant,Morning,Office A,Present,9,Overtime,80
+2025-01-11,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,7,Normal,69
+2025-01-11,E004,Jessica Miller,Sales,Sales Associate,Evening,Office A,Present,7,Normal,73
+2025-01-11,E005,Daniel Wilson,Operations,Operations Manager,Night,Office A,Late,6,Undertime,85
+2025-01-11,E006,Emily Taylor,IT,Data Analyst,Morning,Office A,Present,7,Normal,77
+2025-01-11,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Present,7,Normal,62
+2025-01-11,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office A,Absent,0,Normal,0
+2025-01-11,E009,Joshua Thomas,Sales,Sales Executive,Morning,Remote,Present,8,Normal,60
+2025-01-11,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Present,7,Normal,98
+2025-01-11,E011,Andrew White,IT,System Administrator,Morning,Office A,Present,7,Normal,99
+2025-01-11,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office A,Present,7,Normal,75
+2025-01-11,E013,Ryan Martin,Finance,Auditor,Morning,Office B,Present,8,Normal,84
+2025-01-11,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,7,Normal,98
+2025-01-11,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Remote,Present,7,Normal,85
+2025-01-11,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office A,Present,9,Overtime,98
+2025-01-11,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Remote,Present,9,Overtime,67
+2025-01-11,E018,Lauren Clark,HR,Talent Specialist,Evening,Office B,Absent,0,Normal,0
+2025-01-11,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office B,Present,9,Overtime,64
+2025-01-11,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Remote,Present,7,Normal,61
+2025-01-12,E001,Michael Johnson,HR,HR Executive,Morning,Office A,Present,7,Normal,86
+2025-01-12,E002,Jennifer Williams,Finance,Accountant,Night,Office A,Absent,0,Normal,0
+2025-01-12,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Absent,0,Normal,0
+2025-01-12,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Present,9,Overtime,96
+2025-01-12,E005,Daniel Wilson,Operations,Operations Manager,Morning,Remote,Present,9,Overtime,78
+2025-01-12,E006,Emily Taylor,IT,Data Analyst,Night,Office B,Present,9,Overtime,83
+2025-01-12,E007,Matthew Moore,HR,Recruiter,Morning,Office A,Present,7,Normal,61
+2025-01-12,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Office B,Present,8,Normal,99
+2025-01-12,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office B,Late,4,Undertime,74
+2025-01-12,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Present,7,Normal,78
+2025-01-12,E011,Andrew White,IT,System Administrator,Morning,Office B,Present,9,Overtime,80
+2025-01-12,E012,Elizabeth Harris,HR,HR Coordinator,Night,Remote,Late,6,Undertime,94
+2025-01-12,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Present,7,Normal,84
+2025-01-12,E014,Megan Thompson,Sales,Sales Coordinator,Night,Office B,Present,8,Normal,63
+2025-01-12,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office B,Present,7,Normal,69
+2025-01-12,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office A,Present,8,Normal,76
+2025-01-12,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office A,Absent,0,Normal,0
+2025-01-12,E018,Lauren Clark,HR,Talent Specialist,Morning,Remote,Present,9,Overtime,85
+2025-01-12,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office B,Present,7,Normal,79
+2025-01-12,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office B,Present,8,Normal,94
+2025-01-13,E001,Michael Johnson,HR,HR Executive,Evening,Office B,Present,8,Normal,88
+2025-01-13,E002,Jennifer Williams,Finance,Accountant,Evening,Office B,Present,9,Overtime,96
+2025-01-13,E003,Christopher Davis,IT,Software Engineer,Evening,Office A,Present,9,Overtime,72
+2025-01-13,E004,Jessica Miller,Sales,Sales Associate,Morning,Office B,Present,7,Normal,95
+2025-01-13,E005,Daniel Wilson,Operations,Operations Manager,Night,Office A,Present,9,Overtime,72
+2025-01-13,E006,Emily Taylor,IT,Data Analyst,Night,Office B,Absent,0,Normal,0
+2025-01-13,E007,Matthew Moore,HR,Recruiter,Morning,Office A,Present,7,Normal,95
+2025-01-13,E008,Ashley Anderson,Finance,Financial Analyst,Night,Office B,Late,4,Undertime,94
+2025-01-13,E009,Joshua Thomas,Sales,Sales Executive,Night,Office A,Present,9,Overtime,74
+2025-01-13,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Remote,Present,9,Overtime,70
+2025-01-13,E011,Andrew White,IT,System Administrator,Night,Office B,Present,7,Normal,85
+2025-01-13,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office B,Late,6,Undertime,96
+2025-01-13,E013,Ryan Martin,Finance,Auditor,Evening,Office B,Present,8,Normal,91
+2025-01-13,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Remote,Present,8,Normal,66
+2025-01-13,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office A,Late,5,Undertime,93
+2025-01-13,E016,Hannah Martinez,IT,Cloud Engineer,Night,Remote,Absent,0,Normal,0
+2025-01-13,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office B,Present,8,Normal,99
+2025-01-13,E018,Lauren Clark,HR,Talent Specialist,Evening,Remote,Present,8,Normal,93
+2025-01-13,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office B,Present,8,Normal,90
+2025-01-13,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office B,Absent,0,Normal,0
+2025-01-14,E001,Michael Johnson,HR,HR Executive,Evening,Office A,Present,8,Normal,71
+2025-01-14,E002,Jennifer Williams,Finance,Accountant,Evening,Office A,Present,7,Normal,99
+2025-01-14,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,9,Overtime,79
+2025-01-14,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Present,7,Normal,69
+2025-01-14,E005,Daniel Wilson,Operations,Operations Manager,Morning,Remote,Present,7,Normal,83
+2025-01-14,E006,Emily Taylor,IT,Data Analyst,Morning,Remote,Present,9,Overtime,97
+2025-01-14,E007,Matthew Moore,HR,Recruiter,Evening,Remote,Late,4,Undertime,63
+2025-01-14,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Office A,Late,5,Undertime,71
+2025-01-14,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office A,Present,9,Overtime,69
+2025-01-14,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Office A,Present,8,Normal,95
+2025-01-14,E011,Andrew White,IT,System Administrator,Evening,Remote,Leave,0,Normal,0
+2025-01-14,E012,Elizabeth Harris,HR,HR Coordinator,Night,Office A,Late,4,Undertime,78
+2025-01-14,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,7,Normal,91
+2025-01-14,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office A,Present,8,Normal,98
+2025-01-14,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,7,Normal,81
+2025-01-14,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,8,Normal,61
+2025-01-14,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Remote,Present,7,Normal,88
+2025-01-14,E018,Lauren Clark,HR,Talent Specialist,Night,Office A,Present,8,Normal,92
+2025-01-14,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office A,Present,8,Normal,76
+2025-01-14,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Absent,0,Normal,0
+2025-01-15,E001,Michael Johnson,HR,HR Executive,Morning,Office A,Present,7,Normal,82
+2025-01-15,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Present,8,Normal,68
+2025-01-15,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,7,Normal,72
+2025-01-15,E004,Jessica Miller,Sales,Sales Associate,Morning,Office B,Present,7,Normal,60
+2025-01-15,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Present,8,Normal,77
+2025-01-15,E006,Emily Taylor,IT,Data Analyst,Evening,Office B,Present,8,Normal,60
+2025-01-15,E007,Matthew Moore,HR,Recruiter,Evening,Remote,Present,7,Normal,82
+2025-01-15,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office B,Present,7,Normal,72
+2025-01-15,E009,Joshua Thomas,Sales,Sales Executive,Night,Remote,Present,8,Normal,94
+2025-01-15,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office B,Present,9,Overtime,67
+2025-01-15,E011,Andrew White,IT,System Administrator,Night,Remote,Present,9,Overtime,80
+2025-01-15,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office B,Present,9,Overtime,62
+2025-01-15,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,7,Normal,70
+2025-01-15,E014,Megan Thompson,Sales,Sales Coordinator,Night,Remote,Present,8,Normal,68
+2025-01-15,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,8,Normal,69
+2025-01-15,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office B,Leave,0,Normal,0
+2025-01-15,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office B,Absent,0,Normal,0
+2025-01-15,E018,Lauren Clark,HR,Talent Specialist,Morning,Office B,Present,7,Normal,98
+2025-01-15,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Present,9,Overtime,70
+2025-01-15,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office A,Present,9,Overtime,70
+2025-01-16,E001,Michael Johnson,HR,HR Executive,Morning,Office B,Present,9,Overtime,75
+2025-01-16,E002,Jennifer Williams,Finance,Accountant,Morning,Remote,Late,6,Undertime,92
+2025-01-16,E003,Christopher Davis,IT,Software Engineer,Morning,Office A,Late,6,Undertime,67
+2025-01-16,E004,Jessica Miller,Sales,Sales Associate,Evening,Office A,Present,7,Normal,84
+2025-01-16,E005,Daniel Wilson,Operations,Operations Manager,Morning,Office B,Present,9,Overtime,84
+2025-01-16,E006,Emily Taylor,IT,Data Analyst,Morning,Remote,Absent,0,Normal,0
+2025-01-16,E007,Matthew Moore,HR,Recruiter,Evening,Office B,Present,8,Normal,84
+2025-01-16,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Remote,Leave,0,Normal,0
+2025-01-16,E009,Joshua Thomas,Sales,Sales Executive,Morning,Office A,Late,5,Undertime,65
+2025-01-16,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Late,5,Undertime,95
+2025-01-16,E011,Andrew White,IT,System Administrator,Evening,Remote,Present,7,Normal,98
+2025-01-16,E012,Elizabeth Harris,HR,HR Coordinator,Night,Office A,Present,9,Overtime,65
+2025-01-16,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Leave,0,Normal,0
+2025-01-16,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office A,Present,9,Overtime,62
+2025-01-16,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office A,Present,8,Normal,72
+2025-01-16,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Remote,Present,7,Normal,62
+2025-01-16,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office B,Present,9,Overtime,63
+2025-01-16,E018,Lauren Clark,HR,Talent Specialist,Night,Office B,Absent,0,Normal,0
+2025-01-16,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office B,Absent,0,Normal,0
+2025-01-16,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office B,Present,8,Normal,71
+2025-01-17,E001,Michael Johnson,HR,HR Executive,Night,Office A,Present,9,Overtime,94
+2025-01-17,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Absent,0,Normal,0
+2025-01-17,E003,Christopher Davis,IT,Software Engineer,Night,Office A,Leave,0,Normal,0
+2025-01-17,E004,Jessica Miller,Sales,Sales Associate,Morning,Remote,Late,5,Undertime,97
+2025-01-17,E005,Daniel Wilson,Operations,Operations Manager,Evening,Remote,Present,9,Overtime,80
+2025-01-17,E006,Emily Taylor,IT,Data Analyst,Morning,Office B,Present,8,Normal,75
+2025-01-17,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Late,6,Undertime,81
+2025-01-17,E008,Ashley Anderson,Finance,Financial Analyst,Night,Office B,Present,9,Overtime,98
+2025-01-17,E009,Joshua Thomas,Sales,Sales Executive,Evening,Remote,Present,9,Overtime,88
+2025-01-17,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office A,Present,7,Normal,62
+2025-01-17,E011,Andrew White,IT,System Administrator,Night,Office B,Present,9,Overtime,72
+2025-01-17,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Remote,Present,8,Normal,71
+2025-01-17,E013,Ryan Martin,Finance,Auditor,Evening,Office B,Present,9,Overtime,98
+2025-01-17,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,7,Normal,69
+2025-01-17,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office A,Late,4,Undertime,74
+2025-01-17,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office A,Absent,0,Normal,0
+2025-01-17,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Remote,Present,8,Normal,75
+2025-01-17,E018,Lauren Clark,HR,Talent Specialist,Evening,Office A,Present,7,Normal,70
+2025-01-17,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office A,Late,4,Undertime,91
+2025-01-17,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office A,Present,7,Normal,80
+2025-01-18,E001,Michael Johnson,HR,HR Executive,Morning,Remote,Present,7,Normal,61
+2025-01-18,E002,Jennifer Williams,Finance,Accountant,Night,Office A,Present,7,Normal,97
+2025-01-18,E003,Christopher Davis,IT,Software Engineer,Evening,Office A,Present,9,Overtime,77
+2025-01-18,E004,Jessica Miller,Sales,Sales Associate,Night,Remote,Late,6,Undertime,60
+2025-01-18,E005,Daniel Wilson,Operations,Operations Manager,Night,Office A,Present,7,Normal,84
+2025-01-18,E006,Emily Taylor,IT,Data Analyst,Evening,Office A,Present,9,Overtime,64
+2025-01-18,E007,Matthew Moore,HR,Recruiter,Evening,Office A,Present,7,Normal,82
+2025-01-18,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Remote,Present,8,Normal,89
+2025-01-18,E009,Joshua Thomas,Sales,Sales Executive,Morning,Remote,Present,9,Overtime,88
+2025-01-18,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office B,Present,8,Normal,75
+2025-01-18,E011,Andrew White,IT,System Administrator,Morning,Office B,Present,8,Normal,79
+2025-01-18,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Remote,Present,7,Normal,88
+2025-01-18,E013,Ryan Martin,Finance,Auditor,Morning,Remote,Present,7,Normal,97
+2025-01-18,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office A,Present,7,Normal,63
+2025-01-18,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Remote,Present,7,Normal,99
+2025-01-18,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Remote,Present,8,Normal,67
+2025-01-18,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office A,Present,8,Normal,82
+2025-01-18,E018,Lauren Clark,HR,Talent Specialist,Evening,Remote,Present,8,Normal,99
+2025-01-18,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Office B,Late,4,Undertime,97
+2025-01-18,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office A,Present,8,Normal,81
+2025-01-19,E001,Michael Johnson,HR,HR Executive,Evening,Remote,Present,8,Normal,82
+2025-01-19,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Absent,0,Normal,0
+2025-01-19,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,7,Normal,94
+2025-01-19,E004,Jessica Miller,Sales,Sales Associate,Evening,Office B,Present,7,Normal,97
+2025-01-19,E005,Daniel Wilson,Operations,Operations Manager,Night,Office B,Present,7,Normal,88
+2025-01-19,E006,Emily Taylor,IT,Data Analyst,Evening,Remote,Leave,0,Normal,0
+2025-01-19,E007,Matthew Moore,HR,Recruiter,Evening,Remote,Present,7,Normal,73
+2025-01-19,E008,Ashley Anderson,Finance,Financial Analyst,Night,Remote,Present,9,Overtime,77
+2025-01-19,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office B,Present,8,Normal,95
+2025-01-19,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Remote,Leave,0,Normal,0
+2025-01-19,E011,Andrew White,IT,System Administrator,Night,Remote,Late,5,Undertime,74
+2025-01-19,E012,Elizabeth Harris,HR,HR Coordinator,Night,Remote,Present,8,Normal,94
+2025-01-19,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,8,Normal,94
+2025-01-19,E014,Megan Thompson,Sales,Sales Coordinator,Night,Remote,Absent,0,Normal,0
+2025-01-19,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office B,Present,9,Overtime,73
+2025-01-19,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office B,Present,9,Overtime,80
+2025-01-19,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Remote,Present,9,Overtime,96
+2025-01-19,E018,Lauren Clark,HR,Talent Specialist,Night,Office A,Present,7,Normal,75
+2025-01-19,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office B,Present,9,Overtime,62
+2025-01-19,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Remote,Present,7,Normal,70
+2025-01-20,E001,Michael Johnson,HR,HR Executive,Evening,Remote,Present,9,Overtime,79
+2025-01-20,E002,Jennifer Williams,Finance,Accountant,Evening,Remote,Present,7,Normal,63
+2025-01-20,E003,Christopher Davis,IT,Software Engineer,Evening,Remote,Present,8,Normal,60
+2025-01-20,E004,Jessica Miller,Sales,Sales Associate,Evening,Office B,Present,8,Normal,69
+2025-01-20,E005,Daniel Wilson,Operations,Operations Manager,Night,Remote,Present,8,Normal,73
+2025-01-20,E006,Emily Taylor,IT,Data Analyst,Morning,Office A,Present,8,Normal,95
+2025-01-20,E007,Matthew Moore,HR,Recruiter,Night,Remote,Present,8,Normal,84
+2025-01-20,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Remote,Present,9,Overtime,90
+2025-01-20,E009,Joshua Thomas,Sales,Sales Executive,Night,Remote,Present,8,Normal,95
+2025-01-20,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Office B,Present,8,Normal,62
+2025-01-20,E011,Andrew White,IT,System Administrator,Morning,Remote,Present,7,Normal,67
+2025-01-20,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office B,Present,8,Normal,62
+2025-01-20,E013,Ryan Martin,Finance,Auditor,Night,Remote,Present,9,Overtime,63
+2025-01-20,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Remote,Present,9,Overtime,87
+2025-01-20,E015,Brandon Garcia,Operations,Maintenance Lead,Morning,Office B,Present,9,Overtime,82
+2025-01-20,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office A,Present,8,Normal,91
+2025-01-20,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Remote,Present,7,Normal,97
+2025-01-20,E018,Lauren Clark,HR,Talent Specialist,Morning,Remote,Absent,0,Normal,0
+2025-01-20,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Office B,Present,7,Normal,67
+2025-01-20,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office B,Present,8,Normal,77
+2025-01-21,E001,Michael Johnson,HR,HR Executive,Night,Office B,Present,7,Normal,65
+2025-01-21,E002,Jennifer Williams,Finance,Accountant,Evening,Office B,Present,9,Overtime,63
+2025-01-21,E003,Christopher Davis,IT,Software Engineer,Morning,Remote,Present,7,Normal,95
+2025-01-21,E004,Jessica Miller,Sales,Sales Associate,Night,Office B,Present,7,Normal,88
+2025-01-21,E005,Daniel Wilson,Operations,Operations Manager,Evening,Remote,Present,9,Overtime,95
+2025-01-21,E006,Emily Taylor,IT,Data Analyst,Morning,Remote,Present,8,Normal,73
+2025-01-21,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Present,8,Normal,64
+2025-01-21,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Remote,Present,8,Normal,88
+2025-01-21,E009,Joshua Thomas,Sales,Sales Executive,Night,Office A,Absent,0,Normal,0
+2025-01-21,E010,Amanda Jackson,Operations,Logistics Officer,Evening,Office A,Leave,0,Normal,0
+2025-01-21,E011,Andrew White,IT,System Administrator,Night,Office A,Absent,0,Normal,0
+2025-01-21,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Remote,Present,8,Normal,88
+2025-01-21,E013,Ryan Martin,Finance,Auditor,Night,Office B,Present,9,Overtime,91
+2025-01-21,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office B,Present,7,Normal,69
+2025-01-21,E015,Brandon Garcia,Operations,Maintenance Lead,Morning,Office A,Present,9,Overtime,76
+2025-01-21,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office A,Present,8,Normal,81
+2025-01-21,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office A,Present,8,Normal,84
+2025-01-21,E018,Lauren Clark,HR,Talent Specialist,Evening,Office B,Leave,0,Normal,0
+2025-01-21,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Absent,0,Normal,0
+2025-01-21,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office A,Present,9,Overtime,92
+2025-01-22,E001,Michael Johnson,HR,HR Executive,Evening,Office B,Present,9,Overtime,84
+2025-01-22,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Present,9,Overtime,95
+2025-01-22,E003,Christopher Davis,IT,Software Engineer,Evening,Office B,Leave,0,Normal,0
+2025-01-22,E004,Jessica Miller,Sales,Sales Associate,Morning,Remote,Present,8,Normal,78
+2025-01-22,E005,Daniel Wilson,Operations,Operations Manager,Night,Office A,Present,7,Normal,84
+2025-01-22,E006,Emily Taylor,IT,Data Analyst,Night,Office B,Present,7,Normal,84
+2025-01-22,E007,Matthew Moore,HR,Recruiter,Morning,Office B,Present,7,Normal,60
+2025-01-22,E008,Ashley Anderson,Finance,Financial Analyst,Night,Remote,Present,9,Overtime,99
+2025-01-22,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office B,Present,9,Overtime,72
+2025-01-22,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office A,Present,9,Overtime,68
+2025-01-22,E011,Andrew White,IT,System Administrator,Morning,Office B,Present,7,Normal,79
+2025-01-22,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Remote,Late,4,Undertime,77
+2025-01-22,E013,Ryan Martin,Finance,Auditor,Night,Office A,Present,9,Overtime,61
+2025-01-22,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,7,Normal,86
+2025-01-22,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Remote,Present,8,Normal,85
+2025-01-22,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Office A,Present,7,Normal,71
+2025-01-22,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office A,Present,8,Normal,76
+2025-01-22,E018,Lauren Clark,HR,Talent Specialist,Morning,Remote,Present,9,Overtime,78
+2025-01-22,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Office B,Present,9,Overtime,77
+2025-01-22,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office B,Present,9,Overtime,78
+2025-01-23,E001,Michael Johnson,HR,HR Executive,Morning,Office B,Present,7,Normal,79
+2025-01-23,E002,Jennifer Williams,Finance,Accountant,Morning,Remote,Present,8,Normal,74
+2025-01-23,E003,Christopher Davis,IT,Software Engineer,Night,Office A,Present,7,Normal,83
+2025-01-23,E004,Jessica Miller,Sales,Sales Associate,Evening,Office A,Present,9,Overtime,90
+2025-01-23,E005,Daniel Wilson,Operations,Operations Manager,Evening,Office A,Present,9,Overtime,87
+2025-01-23,E006,Emily Taylor,IT,Data Analyst,Evening,Office A,Late,6,Undertime,95
+2025-01-23,E007,Matthew Moore,HR,Recruiter,Morning,Office B,Present,9,Overtime,69
+2025-01-23,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office B,Absent,0,Normal,0
+2025-01-23,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office A,Present,9,Overtime,85
+2025-01-23,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Remote,Present,9,Overtime,98
+2025-01-23,E011,Andrew White,IT,System Administrator,Night,Office A,Absent,0,Normal,0
+2025-01-23,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Remote,Present,9,Overtime,96
+2025-01-23,E013,Ryan Martin,Finance,Auditor,Evening,Remote,Present,8,Normal,85
+2025-01-23,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,9,Overtime,72
+2025-01-23,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Remote,Absent,0,Normal,0
+2025-01-23,E016,Hannah Martinez,IT,Cloud Engineer,Night,Remote,Present,7,Normal,80
+2025-01-23,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Remote,Absent,0,Normal,0
+2025-01-23,E018,Lauren Clark,HR,Talent Specialist,Night,Office B,Present,9,Overtime,82
+2025-01-23,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Office A,Late,6,Undertime,74
+2025-01-23,E020,Ethan Lewis,Operations,Shift Supervisor,Morning,Office B,Present,7,Normal,66
+2025-01-24,E001,Michael Johnson,HR,HR Executive,Night,Office B,Present,9,Overtime,75
+2025-01-24,E002,Jennifer Williams,Finance,Accountant,Morning,Remote,Present,8,Normal,65
+2025-01-24,E003,Christopher Davis,IT,Software Engineer,Night,Remote,Present,7,Normal,93
+2025-01-24,E004,Jessica Miller,Sales,Sales Associate,Evening,Remote,Absent,0,Normal,0
+2025-01-24,E005,Daniel Wilson,Operations,Operations Manager,Evening,Office B,Present,7,Normal,61
+2025-01-24,E006,Emily Taylor,IT,Data Analyst,Morning,Office B,Present,8,Normal,67
+2025-01-24,E007,Matthew Moore,HR,Recruiter,Morning,Remote,Present,9,Overtime,97
+2025-01-24,E008,Ashley Anderson,Finance,Financial Analyst,Night,Office A,Present,9,Overtime,61
+2025-01-24,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office B,Leave,0,Normal,0
+2025-01-24,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Present,8,Normal,70
+2025-01-24,E011,Andrew White,IT,System Administrator,Morning,Office A,Present,8,Normal,66
+2025-01-24,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office B,Present,9,Overtime,95
+2025-01-24,E013,Ryan Martin,Finance,Auditor,Night,Remote,Present,8,Normal,81
+2025-01-24,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Leave,0,Normal,0
+2025-01-24,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office B,Absent,0,Normal,0
+2025-01-24,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office A,Present,9,Overtime,98
+2025-01-24,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Office A,Present,9,Overtime,71
+2025-01-24,E018,Lauren Clark,HR,Talent Specialist,Morning,Remote,Absent,0,Normal,0
+2025-01-24,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office A,Present,7,Normal,63
+2025-01-24,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office A,Absent,0,Normal,0
+2025-01-25,E001,Michael Johnson,HR,HR Executive,Morning,Office A,Late,6,Undertime,95
+2025-01-25,E002,Jennifer Williams,Finance,Accountant,Night,Remote,Present,7,Normal,82
+2025-01-25,E003,Christopher Davis,IT,Software Engineer,Evening,Office B,Present,9,Overtime,70
+2025-01-25,E004,Jessica Miller,Sales,Sales Associate,Morning,Remote,Present,9,Overtime,72
+2025-01-25,E005,Daniel Wilson,Operations,Operations Manager,Evening,Office A,Present,9,Overtime,95
+2025-01-25,E006,Emily Taylor,IT,Data Analyst,Evening,Remote,Present,8,Normal,60
+2025-01-25,E007,Matthew Moore,HR,Recruiter,Night,Remote,Absent,0,Normal,0
+2025-01-25,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Office A,Present,7,Normal,99
+2025-01-25,E009,Joshua Thomas,Sales,Sales Executive,Evening,Remote,Late,5,Undertime,92
+2025-01-25,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Office A,Present,9,Overtime,81
+2025-01-25,E011,Andrew White,IT,System Administrator,Evening,Office A,Present,9,Overtime,73
+2025-01-25,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office B,Present,7,Normal,92
+2025-01-25,E013,Ryan Martin,Finance,Auditor,Night,Office A,Late,4,Undertime,66
+2025-01-25,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Remote,Present,7,Normal,83
+2025-01-25,E015,Brandon Garcia,Operations,Maintenance Lead,Night,Office A,Present,8,Normal,93
+2025-01-25,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office A,Present,8,Normal,66
+2025-01-25,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office A,Present,9,Overtime,85
+2025-01-25,E018,Lauren Clark,HR,Talent Specialist,Evening,Office A,Present,8,Normal,66
+2025-01-25,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Absent,0,Normal,0
+2025-01-25,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office B,Present,7,Normal,73
+2025-01-26,E001,Michael Johnson,HR,HR Executive,Evening,Office A,Present,9,Overtime,60
+2025-01-26,E002,Jennifer Williams,Finance,Accountant,Night,Remote,Present,9,Overtime,74
+2025-01-26,E003,Christopher Davis,IT,Software Engineer,Morning,Office A,Present,9,Overtime,69
+2025-01-26,E004,Jessica Miller,Sales,Sales Associate,Night,Office A,Absent,0,Normal,0
+2025-01-26,E005,Daniel Wilson,Operations,Operations Manager,Evening,Remote,Present,7,Normal,74
+2025-01-26,E006,Emily Taylor,IT,Data Analyst,Night,Office A,Present,9,Overtime,81
+2025-01-26,E007,Matthew Moore,HR,Recruiter,Evening,Office B,Present,8,Normal,83
+2025-01-26,E008,Ashley Anderson,Finance,Financial Analyst,Night,Remote,Present,8,Normal,88
+2025-01-26,E009,Joshua Thomas,Sales,Sales Executive,Morning,Remote,Present,9,Overtime,85
+2025-01-26,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Present,7,Normal,92
+2025-01-26,E011,Andrew White,IT,System Administrator,Evening,Remote,Absent,0,Normal,0
+2025-01-26,E012,Elizabeth Harris,HR,HR Coordinator,Night,Remote,Present,7,Normal,81
+2025-01-26,E013,Ryan Martin,Finance,Auditor,Morning,Office B,Present,7,Normal,91
+2025-01-26,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office B,Leave,0,Normal,0
+2025-01-26,E015,Brandon Garcia,Operations,Maintenance Lead,Morning,Office A,Present,8,Normal,90
+2025-01-26,E016,Hannah Martinez,IT,Cloud Engineer,Evening,Office A,Present,7,Normal,84
+2025-01-26,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Office A,Present,9,Overtime,85
+2025-01-26,E018,Lauren Clark,HR,Talent Specialist,Evening,Remote,Present,8,Normal,65
+2025-01-26,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Office A,Present,7,Normal,91
+2025-01-26,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Present,8,Normal,62
+2025-01-27,E001,Michael Johnson,HR,HR Executive,Night,Office A,Present,7,Normal,75
+2025-01-27,E002,Jennifer Williams,Finance,Accountant,Evening,Office B,Present,7,Normal,92
+2025-01-27,E003,Christopher Davis,IT,Software Engineer,Morning,Office A,Present,9,Overtime,99
+2025-01-27,E004,Jessica Miller,Sales,Sales Associate,Evening,Office B,Present,8,Normal,95
+2025-01-27,E005,Daniel Wilson,Operations,Operations Manager,Morning,Office B,Absent,0,Normal,0
+2025-01-27,E006,Emily Taylor,IT,Data Analyst,Night,Office A,Present,7,Normal,73
+2025-01-27,E007,Matthew Moore,HR,Recruiter,Night,Office B,Present,9,Overtime,65
+2025-01-27,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Remote,Absent,0,Normal,0
+2025-01-27,E009,Joshua Thomas,Sales,Sales Executive,Evening,Office A,Present,8,Normal,63
+2025-01-27,E010,Amanda Jackson,Operations,Logistics Officer,Night,Remote,Absent,0,Normal,0
+2025-01-27,E011,Andrew White,IT,System Administrator,Night,Remote,Present,7,Normal,65
+2025-01-27,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Remote,Present,9,Overtime,73
+2025-01-27,E013,Ryan Martin,Finance,Auditor,Night,Office B,Present,8,Normal,77
+2025-01-27,E014,Megan Thompson,Sales,Sales Coordinator,Night,Office A,Present,8,Normal,82
+2025-01-27,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office B,Present,7,Normal,99
+2025-01-27,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office A,Present,9,Overtime,93
+2025-01-27,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Remote,Present,7,Normal,64
+2025-01-27,E018,Lauren Clark,HR,Talent Specialist,Night,Remote,Late,5,Undertime,60
+2025-01-27,E019,Victoria Rodriguez,IT,QA Engineer,Night,Office B,Present,9,Overtime,60
+2025-01-27,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Office A,Present,8,Normal,93
+2025-01-28,E001,Michael Johnson,HR,HR Executive,Night,Office B,Present,8,Normal,64
+2025-01-28,E002,Jennifer Williams,Finance,Accountant,Evening,Office A,Leave,0,Normal,0
+2025-01-28,E003,Christopher Davis,IT,Software Engineer,Evening,Office A,Absent,0,Normal,0
+2025-01-28,E004,Jessica Miller,Sales,Sales Associate,Evening,Office B,Present,7,Normal,74
+2025-01-28,E005,Daniel Wilson,Operations,Operations Manager,Morning,Office B,Present,7,Normal,98
+2025-01-28,E006,Emily Taylor,IT,Data Analyst,Morning,Remote,Late,6,Undertime,76
+2025-01-28,E007,Matthew Moore,HR,Recruiter,Morning,Office A,Present,8,Normal,61
+2025-01-28,E008,Ashley Anderson,Finance,Financial Analyst,Morning,Office B,Present,9,Overtime,80
+2025-01-28,E009,Joshua Thomas,Sales,Sales Executive,Morning,Office A,Present,7,Normal,85
+2025-01-28,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office A,Absent,0,Normal,0
+2025-01-28,E011,Andrew White,IT,System Administrator,Evening,Office A,Absent,0,Normal,0
+2025-01-28,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Remote,Present,9,Overtime,64
+2025-01-28,E013,Ryan Martin,Finance,Auditor,Night,Office A,Present,8,Normal,93
+2025-01-28,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office A,Absent,0,Normal,0
+2025-01-28,E015,Brandon Garcia,Operations,Maintenance Lead,Morning,Office A,Present,9,Overtime,73
+2025-01-28,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,9,Overtime,80
+2025-01-28,E017,Jacob Robinson,Finance,Budget Analyst,Evening,Remote,Absent,0,Normal,0
+2025-01-28,E018,Lauren Clark,HR,Talent Specialist,Morning,Remote,Present,8,Normal,88
+2025-01-28,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Office A,Present,9,Overtime,69
+2025-01-28,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Remote,Present,9,Overtime,73
+2025-01-29,E001,Michael Johnson,HR,HR Executive,Morning,Office B,Present,8,Normal,76
+2025-01-29,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Present,7,Normal,83
+2025-01-29,E003,Christopher Davis,IT,Software Engineer,Morning,Office B,Present,7,Normal,74
+2025-01-29,E004,Jessica Miller,Sales,Sales Associate,Morning,Office B,Late,5,Undertime,81
+2025-01-29,E005,Daniel Wilson,Operations,Operations Manager,Morning,Remote,Present,8,Normal,78
+2025-01-29,E006,Emily Taylor,IT,Data Analyst,Evening,Office B,Present,9,Overtime,63
+2025-01-29,E007,Matthew Moore,HR,Recruiter,Morning,Office B,Present,8,Normal,96
+2025-01-29,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office B,Leave,0,Normal,0
+2025-01-29,E009,Joshua Thomas,Sales,Sales Executive,Night,Office B,Present,8,Normal,98
+2025-01-29,E010,Amanda Jackson,Operations,Logistics Officer,Morning,Office B,Present,9,Overtime,74
+2025-01-29,E011,Andrew White,IT,System Administrator,Morning,Remote,Absent,0,Normal,0
+2025-01-29,E012,Elizabeth Harris,HR,HR Coordinator,Evening,Office B,Absent,0,Normal,0
+2025-01-29,E013,Ryan Martin,Finance,Auditor,Morning,Office A,Present,7,Normal,80
+2025-01-29,E014,Megan Thompson,Sales,Sales Coordinator,Morning,Office A,Present,7,Normal,83
+2025-01-29,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office B,Absent,0,Normal,0
+2025-01-29,E016,Hannah Martinez,IT,Cloud Engineer,Night,Office B,Present,9,Overtime,69
+2025-01-29,E017,Jacob Robinson,Finance,Budget Analyst,Morning,Remote,Present,8,Normal,76
+2025-01-29,E018,Lauren Clark,HR,Talent Specialist,Evening,Office B,Present,8,Normal,82
+2025-01-29,E019,Victoria Rodriguez,IT,QA Engineer,Morning,Remote,Present,9,Overtime,69
+2025-01-29,E020,Ethan Lewis,Operations,Shift Supervisor,Night,Office A,Present,7,Normal,80
+2025-01-30,E001,Michael Johnson,HR,HR Executive,Evening,Office A,Present,7,Normal,69
+2025-01-30,E002,Jennifer Williams,Finance,Accountant,Morning,Office B,Present,9,Overtime,76
+2025-01-30,E003,Christopher Davis,IT,Software Engineer,Evening,Remote,Present,7,Normal,72
+2025-01-30,E004,Jessica Miller,Sales,Sales Associate,Night,Office A,Present,9,Overtime,85
+2025-01-30,E005,Daniel Wilson,Operations,Operations Manager,Morning,Remote,Present,8,Normal,83
+2025-01-30,E006,Emily Taylor,IT,Data Analyst,Evening,Office B,Present,7,Normal,94
+2025-01-30,E007,Matthew Moore,HR,Recruiter,Night,Remote,Absent,0,Normal,0
+2025-01-30,E008,Ashley Anderson,Finance,Financial Analyst,Evening,Office A,Present,9,Overtime,94
+2025-01-30,E009,Joshua Thomas,Sales,Sales Executive,Night,Office B,Present,7,Normal,68
+2025-01-30,E010,Amanda Jackson,Operations,Logistics Officer,Night,Office B,Present,8,Normal,87
+2025-01-30,E011,Andrew White,IT,System Administrator,Night,Office B,Present,7,Normal,86
+2025-01-30,E012,Elizabeth Harris,HR,HR Coordinator,Morning,Office B,Present,7,Normal,96
+2025-01-30,E013,Ryan Martin,Finance,Auditor,Evening,Office A,Present,7,Normal,63
+2025-01-30,E014,Megan Thompson,Sales,Sales Coordinator,Evening,Office B,Absent,0,Normal,0
+2025-01-30,E015,Brandon Garcia,Operations,Maintenance Lead,Evening,Office A,Present,9,Overtime,68
+2025-01-30,E016,Hannah Martinez,IT,Cloud Engineer,Morning,Remote,Present,8,Normal,94
+2025-01-30,E017,Jacob Robinson,Finance,Budget Analyst,Night,Office A,Present,7,Normal,68
+2025-01-30,E018,Lauren Clark,HR,Talent Specialist,Evening,Office B,Absent,0,Normal,0
+2025-01-30,E019,Victoria Rodriguez,IT,QA Engineer,Evening,Remote,Present,8,Normal,70
+2025-01-30,E020,Ethan Lewis,Operations,Shift Supervisor,Evening,Remote,Present,9,Overtime,72
